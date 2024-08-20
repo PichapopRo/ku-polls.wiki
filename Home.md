@@ -3,4 +3,5 @@ This project was meant to create a voting method that is better than the method 
 
 # Project Documentation
 - [Vision and Scope](https://github.com/PichapopRo/ku-poll/wiki/Vision-and-Scope)
+- [Project Plans](https://github.com/PichapopRo/ku-poll/wiki/Project-Plan)
 
