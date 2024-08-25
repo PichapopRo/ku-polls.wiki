@@ -9,13 +9,16 @@
 - Visiter can select a poll question and select (“vote”) for a choice. His vote is added to the total for that choice.
 - Visitors can see the total votes for each choice in a poll.
 - Each poll has a publication date (start date) & is visible only on or after this date.
-- Poll questions and choices can be added or changed using the admin interface.
+- The admin interface can add or change Poll questions and choices.
 
-## Tasks
-| Task Title | Description | Status |
-|------------|-------------|--------|
-| Django application initialization | Setting up Django and follow the instructions in tutorial part 1 and Initialize the Django application and a “polls” app with a simple page template, and define URLs. Learn the Django project structure and how to use the ‘manage.py’ script.| In Progress |
-| Implement tutorial part 2| | To Do |
-| Implement tutorial part 3| | To DO |
-| Implement tutorial part 4| | To Do |
-| Implement tutorial part 5| | To Do |
+## Milestones
+- Successfully installed Django
+- Implemented tutorials 1 and 2
+- Implemented tutorials 3 and 4
+- Implemented tutorials 5 and 6
+- Everything works correctly without any errors
+- Merge and close pull request
+
+## Acceptance Criteria
+- Got more knowledge of Django
+- Every feature must function normally without any errors
