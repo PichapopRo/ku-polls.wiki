@@ -1,5 +1,5 @@
 # Project Documentation
-- [Vision Statement](../../../wiki/Vision%20Statement)
+- [Vision Statement](../../ku-polls/wiki/Vision%20Statement)
 - [Requirements](../../../wiki/Requirements)
 - [Project Plan](../../../wiki/Project%20Plan)
 - [Iteration 1 Plan](../../../wiki/Iteration-1-Plan)
