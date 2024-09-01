@@ -1,5 +1,6 @@
 # Project Documentation
-- [Vision and Scope](https://github.com/PichapopRo/ku-poll/wiki/Vision-and-Scope)
-- [Project Plans](https://github.com/PichapopRo/ku-poll/wiki/Project-Plan)
-- [Requirement](https://github.com/PichapopRo/ku-poll/wiki/Requirements)
-- [Iteration 1 Plan](https://github.com/PichapopRo/ku-polls/wiki/Iteration-1-Plan)
+- [Vision Statement](../../wiki/Vision%20Statement)
+- [Requirements](../../wiki/Requirements)
+- [Project Plan](../../wiki/Project%20Plan)
+- [Iteration 1 Plan](../../wiki/Iteration-1-Plan)
+- [Iteration 2 Plan](../../wiki/iteration-2-Plan)
