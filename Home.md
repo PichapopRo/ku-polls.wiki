@@ -1,5 +1,5 @@
 # Project Documentation
-- [Vision Statement](../../ku-polls/wiki/Vision-and-Scope)
+- [Vision Statement](Vision-and-Scope)
 - [Requirements](../../ku-polls/wiki/Requirements)
 - [Project Plan](../../ku-polls/wiki/Project-Plan)
 - [Iteration 1 Plan](../../ku-polls/wiki/Iteration-1-Plan)
