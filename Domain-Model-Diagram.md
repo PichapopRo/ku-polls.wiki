@@ -6,6 +6,6 @@
 
 
 ## Iteration 3
-![image](https://github.com/user-attachments/assets/9fb7719b-56f5-452f-b789-70441730d723)
+![image](https://github.com/user-attachments/assets/9e096175-0ed0-42a4-b1dc-b2b4ec921295)
 
-The model diagram shows that limiting user votes to 1 means adding a vote model and a user model. Votes use the user to check if this user has already voted on this question by taking the username from the user model.
+The model diagram shows that limiting user votes to 1 means adding a voting model and a user model. Votes use the user to check if this user has already voted on this question by taking the username from the user model.
