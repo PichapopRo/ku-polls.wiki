@@ -6,6 +6,7 @@
 
 
 ## Iteration 3
-![image](https://github.com/user-attachments/assets/9e096175-0ed0-42a4-b1dc-b2b4ec921295)
+![image](https://github.com/user-attachments/assets/e00f51b9-954d-45d0-b091-8c3d248278b7)
+
 
 The model diagram shows that limiting user votes to 1 means adding a voting model and a user model. Votes use the user to check if this user has already voted on this question by taking the username from the user model.
