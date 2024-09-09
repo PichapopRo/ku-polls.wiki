@@ -16,3 +16,8 @@
 - User able to create an account
 - User can log in and out
 - Be able to get logs from logging
+
+## Acceptance Criteria
+- User be able to log in and logout
+- User can only vote once per poll
+- Visitors can create an account
