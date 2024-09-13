@@ -17,4 +17,3 @@ This iteration is about cleaning up the code and improving the UI with one more 
 - Successfully improved the result page
 - Wrapped everything up and merged iteration4 into the main branch
 - Notified the examiner of the project.
-- 
